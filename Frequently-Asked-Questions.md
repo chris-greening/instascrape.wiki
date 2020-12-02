@@ -22,7 +22,7 @@ This can occur because:
  
 ## Does instascrape support the ?__a=1 endpoint? 
 
-Nope! Word on the internet (\*cough\* Stack Overflow) has it that this endpopint is in the process of being deprecated as a stable means of collecting data from Instagram. Thus, instascrape does not support scraping from any URL with this query string. I also suspect that requesting from these endpoints runs the risk of temporarily flagging your requests as suspicious (see _**Misc. suspicious activity**_ for more info) 
+Nope! Word on the internet (\*cough\* Stack Overflow) has it that this endpoint is in the process of being deprecated as a stable means of collecting data from Instagram. Thus, instascrape does not support scraping from any URL with this query string. I also suspect that requesting from these endpoints runs the risk of temporarily flagging your requests as suspicious (see _**Misc. suspicious activity**_ for more info) 
 
 ## Does instascrape use the official Instagram API?
 

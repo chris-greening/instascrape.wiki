@@ -26,4 +26,8 @@ Nope! Word on the internet (\*cough\* Stack Overflow) has it that this endpopint
 
 ## Does instascrape use the official Instagram API?
 
-Haha nope, instascrape operates entirely outside of the official API. Instagram has been stripping away access to their developer API for years now. As far as I know, their API has been totally disabled as of June 29, 2020 (per this [document](https://www.instagram.com/developer/)) instascrape primarily scrapes HTML and JSON data received in standard HTTP requests. 
+Haha nope, instascrape operates entirely outside of the official API. Instagram has been stripping away access to their developer API for a few years now. As far as I know, their API has been totally disabled as of June 29, 2020 (per this [document](https://www.instagram.com/developer/)) instascrape primarily scrapes HTML and JSON data received in standard HTTP requests. 
+
+## Does instascrape support scraping dynamic content from Instagram out-of-the-box? 
+
+As of now, no it does not. Scraping certain dynamic content from Instagram such as the usernames of all followers, all comments on a post, and even all posts on a users page is not immediately supported by instascrape. Instascrape does not render any JavaScript, it simply scrapes data from standard HTTP requests to Instagram. instascrape can however work in conjunction and even be extended by tools such as Selenium, Scrapy, pyppeteer, requests-html, other Instagram scraping packages, etc.

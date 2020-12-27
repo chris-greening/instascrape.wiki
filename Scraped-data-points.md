@@ -51,5 +51,9 @@ Coming Soon!
 # Reel
 Coming Soon!
 
-#IGTV
+# IGTV
 Coming Soon! 
+
+<p align="center">
+  <img src="https://github.com/chris-greening/instascrape/blob/master/media/logopic.png">
+</p>

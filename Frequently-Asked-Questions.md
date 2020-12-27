@@ -32,6 +32,9 @@ Haha nope, instascrape operates entirely outside of the official API. Instagram 
 
 As of now, no it does not. Scraping certain dynamic content from Instagram such as the usernames of all followers, all comments on a post, and even all posts on a users page is not immediately supported by instascrape. Instascrape does not render any JavaScript, it simply scrapes data from standard HTTP requests to Instagram. instascrape can however work in conjunction and even be extended by tools such as Selenium, Scrapy, pyppeteer, requests-html, other Instagram scraping packages, etc.
 
+## What scraped data becomes available after scraping? 
+See the [Scraped data points](https://github.com/chris-greening/instascrape/wiki/Scraped-data-points) section of the wiki.
+
 <p align="center">
   <img src="https://github.com/chris-greening/instascrape/blob/master/media/logopic.png">
 </p>

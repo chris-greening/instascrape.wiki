@@ -1,5 +1,13 @@
 In this section, we're going to take a look at what scraped data becomes available after using an `instascrape` scraper. All data points are available as instance attributes after the `scrape` instance method is called on the object. Each attribute is named to be semantic and expressive and should be relatively self explanatory. 
 
+## Table of Contents
+* [Profile](#profile)
+* [Post](#post)
+* [Hashtag](#hashtag)
+* [Location](#location)
+* [Reel](#reel)
+* [IGTV](#igtv)
+
 # Profile 
 
 - `logging_page_id`
@@ -40,7 +48,41 @@ In this section, we're going to take a look at what scraped data becomes availab
 - `posts`
 
 # Post 
-Coming Soon! 
+
+- `id`
+- `shortcode`
+- `height`
+- `width`
+- `gating_info`
+- `fact_check_overall_rating`
+- `fact_check_information`
+- `sensitivity_friction_info`
+- `media_overlay_info`
+- `media_preview`
+- `display_url`
+- `accessibility_caption`
+- `is_video`
+- `tracking_token`
+- `tagged_users`
+- `caption`
+- `caption_is_edited`
+- `has_ranked_comments`
+- `comments`
+- `comments_disabled`
+- `commenting_disabled_for_viewer`
+- `timestamp`
+- `likes`
+- `location`
+- `viewer_has_liked`
+- `viewer_has_saved`
+- `viewer_has_saved_to_collection`
+- `viewer_in_photo_of_you`
+- `viewer_can_reshare`
+- `video_url`
+- `has_audio`
+- `video_view_count`
+- `username`
+- `full_name` 
 
 # Hashtag 
 Coming Soon!

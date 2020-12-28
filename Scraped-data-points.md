@@ -1,5 +1,3 @@
-In this section, we're going to take a look at what scraped data becomes available after using an `instascrape` scraper. All data points are available as instance attributes after the `scrape` instance method is called on the object. Each attribute is named to be semantic and expressive and should be relatively self explanatory. 
-
 ## Table of Contents
 * [Profile](#profile)
 * [Post](#post)

@@ -1,5 +1,7 @@
 # ❔ Welcome to the FAQ! ❔ 
 
+******UPDATE COMING SOON TO REFLECT CHANGES IN INSTASCRAPE 2.X.X******
+
 Below is a list of frequently asked or anticipated questions that pertain to instascrape and their respective answers. If you don't see a satisfactory question/answer here, feel free to contact me! (see [Support](https://github.com/chris-greening/instascrape#Support))
 
 ## Why is my code raising an InstagramLoginRedirectError?
